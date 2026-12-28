@@ -1,7 +1,7 @@
 ## Info toko
 
 * Fara Creative menjual kursi gaming, kursi kantor, meja gaming, meja kerja, meja laptop, dan rak TV. Semua unit baru ya kak.
-* Instagram dan website: koleksi lengkap di Instagram @kursigaming.jogja dan website https://faracreative.netlify.app ya kak.
+* Koleksi lengkap ada di Instagram @kursigaming.jogja dan website https://faracreative.netlify.app ya kak.
 
 ## Lokasi
 
