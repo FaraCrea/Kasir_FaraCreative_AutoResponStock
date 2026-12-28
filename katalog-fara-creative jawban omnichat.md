@@ -1,33 +1,47 @@
 ## Info toko
 
-* Jogja (showroom, unit lengkap, bisa langsung coba): Jl. Kapten Haryadi, Ngentak, Sinduharjo, Ngaglik, Sleman | Buka tiap hari 10.00–19.00 | WA 0877-6773-0804 | Maps: https://maps.google.com/?cid=12026748438122640667
-* Solo (kabari dulu sebelum mampir ya kak): Jl. Utara Lapangan Blulukan I, Blulukan, Colomadu, Karanganyar | Buka 09.00–17.00 | WA 0895-4064-13715 | Maps: https://maps.google.com/?cid=12947207283185585667
-* Klaten (khusus ambil barang dengan janji temu): Prambanan, Klaten | WA 0877-6773-0804 | Maps: https://maps.google.com/?cid=5701841253916305799
-* Jam buka: Showroom Jogja buka tiap hari jam 10.00–19.00 kak; Solo jam 09.00–17.00 (kabari dulu sebelum datang ya); Klaten sesuai janji temu aja.
-* WhatsApp: Boleh langsung chat ke WA kami ya kak, Jogja/Klaten di 0877-6773-0804 dan Solo di 0895-4064-13715 (sebut kode unitnya biar cepat kami cekin!).
-* Media sosial: Intip koleksi lengkap kami di Instagram @kursigaming.jogja atau website faracreative.netlify.app ya kak.
+* Fara Creative menjual kursi gaming, kursi kantor, meja gaming, meja kerja, meja laptop, dan rak TV. Semua unit baru ya kak.
+* Instagram dan website: koleksi lengkap di Instagram @kursigaming.jogja dan website https://faracreative.netlify.app ya kak.
+
+## Lokasi
+
+* Jogja (showroom, unit lengkap, bisa langsung coba): Jl. Kapten Haryadi, Ngentak, Sinduharjo, Ngaglik, Sleman | Maps: https://maps.google.com/?cid=12026748438122640667
+* Solo (kabari dulu sebelum mampir ya kak): Jl. Utara Lapangan Blulukan I, Blulukan, Colomadu, Karanganyar | Maps: https://maps.google.com/?cid=12947207283185585667
+* Klaten (ambil barang, janjian dulu ya kak): Prambanan, Klaten | Maps: https://maps.google.com/?cid=5701841253916305799
+
+## Jam buka
+
+* Showroom Jogja buka tiap hari jam 10.00–19.00 ya kak.
+* Solo buka jam 09.00–17.00, kabari dulu sebelum datang ya kak.
+* Klaten sesuai janji temu ya kak.
+
+## Kontak
+
+* WhatsApp Jogja/Klaten: 0877-6773-0804
+* WhatsApp Solo: 0895-4064-13715
 
 ## Area antar
 
-* Bisa coba shareloc ya kak,kami cek dulu apakah masuk area pengantaran kam.
+* Kami antar ke Sleman, Kota Yogyakarta, dan Bantul ya kak.
+* Kami juga antar ke Magelang, Boyolali, Klaten, Solo, Sukoharjo, dan Sragen. Daerah lain boleh shareloc, kami cek dulu.
 
 ## Pembayaran
 
-* Bisa banget COD kak! Bayarnya nanti pas barang sudah sampai di rumah dan dicek, jadi nggak perlu transfer di depan sama sekali; coba shareloc kak, biar kami cek dulu jangkauan dan ongkirnya ya.
+* Bisa COD kak, bayar setelah barang sampai dan dicek. Tidak perlu transfer di depan.
 
-## Pengiriman
+## Ongkir
 
-* Ongkirnya menyesuaikan jarak dari toko terdekat ya kak, jadi nggak ada tarif tetap; boleh shareloc dulu aja, nanti kami hitungkan ongkir pastinya sebelum kakak putuskan jadi atau nggak.
-* Perakitan gratis dari kami kak! Mau dikirim sudah dirakit siap pakai atau masih dalam dus juga bisa, tinggal request aja.
-
-## Garansi
-
-* Semua unit kami kondisinya baru ya kak; kalau pas diterima ada kendala fungsi, segera kabari kami maksimal 24 jam setelah barang sampai biar bisa kami bantu.
+* Ongkir menyesuaikan jarak dari toko terdekat ya kak. Boleh shareloc, kami hitungkan dulu sebelum kakak memutuskan.
 
 ## Aturan jual beli
 
-* Mau order banyak sekalian buat kantor atau usaha? Bisa banget kak, kirim aja jumlah dan lokasinya lewat WA biar kami bantu siapkan.
-* Semua produk kami 100% unit baru ya kak, bukan barang bekas, dan harga bisa berubah sewaktu-waktu (boleh tanya WA dengan sebut kode unit untuk memastikan harga terbaru).
+* Perakitan gratis kak, bisa dikirim sudah dirakit atau masih dalam dus.
+* Bisa order banyak untuk kantor atau usaha, kirim jumlah dan lokasinya lewat WA ya kak.
+* Semua produk unit baru, bukan bekas. Harga bisa berubah sewaktu-waktu, sebut kode unit lewat WA untuk memastikan.
+
+## Garansi
+
+* Kalau ada kendala fungsi saat diterima, kabari kami maksimal 24 jam setelah barang sampai ya kak. Kami tidak menerima retur.
 
 ### K101: Kursi Standart
 
